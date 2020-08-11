@@ -16,4 +16,4 @@ Use Gradle wrapper instead of local Gradle distribution. To do so, use `gradlew 
 
 By default, Gradle build does not support snapshots. Although it is possible to make Gradle work with them, it turned out to be troublesome.
 
-That's why the framework development is based on interim release versions done using patch version component (e.g. 1.5.25) and official release versions where the last (patch) component is zero (e.g. 1.5.0).
+That's why the framework development is based on interim release versions done using patch version component (e.g. 1.5.25) and official release versions where the last (patch) component is zero (e.g. 1.5.0). Please see [[Versioning|Versioning]] for details.
