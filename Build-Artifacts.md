@@ -3,5 +3,4 @@ When building the project, Travis CI server generates two artifacts: a test repo
 To access and view the artifacts, navigate to the [GCP console](https://console.cloud.google.com/storage/browser/spine-dev.appspot.com) and download them from the Google Cloud Storage. 
 
 
-### Note 
-This action requires a GCS permission. To obtain it, [contact](https://github.com/SpineEventEngine/) Spine developers.
+> **Note:** This action requires a GCS permission. To obtain it, please [contact us](mailto:developers@spine.io).
