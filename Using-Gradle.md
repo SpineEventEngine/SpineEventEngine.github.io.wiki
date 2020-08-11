@@ -12,7 +12,7 @@ Use Gradle wrapper instead of local Gradle distribution. To do so, use `gradlew 
 > ***Note:*** Before configuring Gradle, make sure you have granted execution rights to Gradle wrapper on Unix-based systems
  using the `chmod +x ./gradlew` command.
 
-## Not using snapshots
+## Not using snapshot versions
 
 By default, Gradle build does not support snapshots. Although it is possible to make Gradle work with them, it turned out to be troublesome.
 
