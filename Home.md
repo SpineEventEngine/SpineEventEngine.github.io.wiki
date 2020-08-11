@@ -16,7 +16,7 @@ This wiki space provides some information which you may find useful when contrib
 * [[Javadoc|Javadoc]]
 * [[Validating Builders|Validating-Builders]]
 
-### Editing core-java wiki pages
+### Editing wiki pages
 To edit the wiki pages and contribute to the current space content: 
 1. Install a user browser script plugin to customize wiki pages look and features:
   * for **Firefox** — [Greasemonkey](http://greasemonkey.mozdev.org/)
