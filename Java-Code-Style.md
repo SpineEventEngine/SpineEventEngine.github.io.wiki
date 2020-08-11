@@ -1,3 +1,7 @@
+We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with 4 spaces (instead of 2) for indentation. Other extensions and changes are described below. 
+
+***
+
 **Table of contents**
 
 * [Javadocs](#javadocs)
@@ -19,8 +23,6 @@
 
 
 ***
-
-We use [Google Style](https://google.github.io/styleguide/javaguide.html) conventions with 4 spaces (instead of 2) for indentation. Other extensions and changes described below. 
 
 ## Javadocs
 
