@@ -13,12 +13,10 @@ Please see the [Projects](https://github.com/orgs/SpineEventEngine/projects) pag
 
 The patch versions are _released_ in case of an urgent fix required for an issue discovered in a minor version update.
 
-In the rest, path versions are used internally _instead_ of snapshot versions that proved to be troublesome under Gradle.
+In the rest, patch versions are used internally _instead_ of snapshot versions that proved to be troublesome under Gradle.
 
 Every advancement of a code tree **MUST** increment the patch component of the version number (e.g. 1.5.27).
 
 ## Special flavour versions
 
-In some rare cases a version may address a specific need and be recognisable among the other versions. In such a case we use alpha suffix in the patch component. For example, the version `2.0.0-jdk8` is a special build of v2 which is made for JDK8 rather than JDK11.
-
-
+In some rare cases, a version may address a specific need and be recognizable among the other versions. In such a case we use alpha suffix in the patch component. For example, the version `2.0.0-jdk8` is a special build of v2 which is made for JDK8 rather than JDK11.
