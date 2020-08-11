@@ -14,7 +14,7 @@ This wiki space provides some information which you may find useful when contrib
 * [[Protobuf Code Style|Protobuf-Code-Style]]
 * [[Java Code Style|Java-Code-Style]]
 * [[Javadoc|Javadoc]]
-* [[Validating Builders Generation|Validating-Builders-Generation]]
+* [[Validating Builders|Validating-Builders]]
 
 ### Editing core-java wiki pages
 To edit the wiki pages and contribute to the current space content: 
