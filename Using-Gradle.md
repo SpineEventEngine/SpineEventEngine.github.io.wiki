@@ -7,26 +7,13 @@ Spine uses Gradle as the project build system.
 Wait for Maven repositories to be updated and indexes downloaded and built.
 3. Build the project.
 
-Use Gradle wrapper instead of local Gradle distrubution. To do so, use `gradlew clean` instead of `gradle clean` and so on.
+Use Gradle wrapper instead of local Gradle distribution. To do so, use `gradlew clean` instead of `gradle clean` and so on.
 
 > ***Note:*** Before configuring Gradle, make sure you have granted execution rights to Gradle wrapper on Unix-based systems
  using the `chmod +x ./gradlew` command.
 
-## Working with snapshots
-By default, Gradle build does not support snapshots. If you want to use a snapshot Spine build, your build scripts need to have the setup described below. 
+## Not using snapshots
 
-#### Zero amount of seconds for caching
-```        
-    configurations.all { 
-        resolutionStrategy.cacheChangingModulesFor 0, 'seconds' 
-    }
-```
+By default, Gradle build does not support snapshots. Although it is possible to make Gradle work with them, it turned out to be troublesome.
 
-#### `Changing` property for dependency set to `true`
-Set up your snapshot dependencies to have `changing` property. For example:
-```
-   compile group: 'org.spine3', name: 'core-java', version: '0.1-SNAPSHOT', changing:true
-```
-
-#### Repeating for `buildscript`
-Do the same for `buildscript` dependencies: repeat `configurations` section and apply `changing` attribute to `classpath` and other dependencies.
+That's why the framework development is based on interim release versions done using patch version component (e.g. 1.5.25) and official release versions where the last (patch) component is zero (e.g. 1.5.0).
