@@ -11,10 +11,10 @@
 ## General Rules
 * *4 spaces* (instead of 2) for indentation —
   we want it less dense and inline with Java indentation.
-* 120 characters right margin (instead of 80 or 100);
+* 100 characters right margin;
 
 ## File header
-A proto file header should be follow the layout below:
+A proto file header should follow the layout below:
 
 ``````protobuf
 //
@@ -40,7 +40,7 @@ Spine-related imports should follow after an empty line break.
 
 ## API documentation
 
-If a documentation of a type or a field fits into one paragraph, do NOT add an empty line after the paragraph.
+If documentation of a type or a field fits into one paragraph, do NOT add an empty line after the paragraph.
 
 ```proto
 // This is now to document a proto type description of which
@@ -62,7 +62,7 @@ message TwoParaExample {
 
    // This field requires more explanation.
    //
-   // It could be this, and it could be that. Have empty line in such a text.
+   // It could be this, and it could be that. Have an empty line in such a text.
    //
    uint32 bar = 2;
 }
@@ -129,6 +129,6 @@ and other methods that play nicely with singular field names.
 > with the Google Cloud API.
 >
 > Since the framework isolates the infrastructure aspects (such as cloud environment or
-> storage), the Cloud API is going to accessed by minority of developers of a Spine-based project. 
+> storage), the Cloud API is going to be accessed by a minority of developers of a Spine-based project. 
 > Most of the developers of such a project won't face the naming inconsistency, 
 > while enjoying better pronounced API of their domain.
