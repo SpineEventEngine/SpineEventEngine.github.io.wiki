@@ -16,6 +16,7 @@ This wiki space provides some information which you may find useful when contrib
 * [[Java Code Style|Java-Code-Style]]
 * [[Javadoc|Javadoc]]
 * [[Validating Builders|Validating-Builders]]
+* [[Encrypting credential files for Travis|Encrypting-credential-files-for-Travis]]
 
 ### Editing wiki pages
 To edit the wiki pages and contribute to the current space content: 
@@ -23,3 +24,7 @@ To edit the wiki pages and contribute to the current space content:
   * for **Firefox** — [Greasemonkey](http://greasemonkey.mozdev.org/)
   * for **Chrome** — [Tempermonkey](http://tampermonkey.net/).
 2. Install [GitHub TOC User Script](http://spine3.org/gmscripts/add-toc.user.js). 
+
+### Procedures for creating a new repository
+ * [Splitting a subfolder out into a new repository](https://help.github.com/en/articles/splitting-a-subfolder-out-into-a-new-repository)
+ * [[Encrypting credential files for Travis|Encrypting-credential-files-for-Travis]]
