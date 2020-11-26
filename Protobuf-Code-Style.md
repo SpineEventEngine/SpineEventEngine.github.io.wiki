@@ -95,7 +95,7 @@ Please use \` \` quotes (as in Markdown) to mark code names in Protobuf document
 
 ````protobuf
   // This field contains string representation of `AggregateId`.
-  string aggregate_id = 5;
+  string aggregate = 5;
 ````
 ## Naming `repeated` and `map` fields
 Repeated and map fields should be singular. 
